@@ -1,73 +1,52 @@
-# React + TypeScript + Vite
+# Clactify — IoT/AI Classroom Activity Monitoring Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Web dashboard for **Clactify**, an IoT and AI-powered classroom activity monitoring and lecture evaluation system (Capstone Project, Bachelor of Computer Engineering, Telkom University).
 
-Currently, two official plugins are available:
+**Live Demo:** [web-iot-monitoring.vercel.app](https://web-iot-monitoring.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Clactify Dashboard UI Preview](./docs/preview.svg)
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Higher education learning evaluation often relies on subjective self-reporting or manual observation. Clactify provides lecturers and study program administrators with objective, traceable classroom activity analytics generated via speech-to-text and AI classification, paired with raw data and session video for validation.
 
-## Expanding the ESLint configuration
+## Architecture Flow
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```mermaid
+flowchart LR
+    A["Classroom IoT / Audio"] --> B["Speech-to-Text & AI Classification (FastAPI)"]
+    B --> C["Supabase Database & Realtime"]
+    C --> D["Clactify React + TypeScript Dashboard"]
+    D --> E["PDF Evaluation Reports & Video Validation"]
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Key Features
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- **9 Core Dashboard Pages:** Implemented from custom Figma designs, covering Dashboard (KPI cards & 3 chart types), Monitoring Results, Monitoring Detail, Evaluation Reports, Schedule Input, and Settings.
+- **AI Validation & Traceability:** Session detail view displaying recorded session video alongside raw data so AI classification results can be verified.
+- **Realtime Data Updates:** Uses **Supabase Realtime** instead of polling to reduce unnecessary HTTP requests.
+- **Security & Role-Based Access Control (RBAC):** Custom route guards (`AdminRoute` / `ProtectedRoute`) governing stakeholder access, login rate limiting, and idle auto-logout (`react-idle-timer`).
+- **Evaluation Reports:** Informative summary views exportable to PDF/CSV.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Tech Stack
+
+- **Frontend:** React 19, TypeScript, Vite, Tailwind CSS, React Router
+- **Data & Visualization:** Recharts, PapaParse, React Calendar, Framer Motion, Lucide React
+- **Backend & Auth Integration:** Supabase (`@supabase/supabase-js`), Axios, FastAPI backend
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
 ```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Outcome
+
+- **User Acceptance Testing (UAT):** Passed UAT by the Secretary of the Computer Engineering Study Program, Telkom University (June 17, 2026) across all tested modules.

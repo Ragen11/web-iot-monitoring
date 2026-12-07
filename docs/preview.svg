@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="maroon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8b2635"/>
+      <stop offset="100%" stop-color="#6d1d29"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <!-- Browser Frame -->
+  <rect x="36" y="28" width="888" height="484" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="36" y="28" width="888" height="36" rx="14" fill="#f8fafc"/>
+  <rect x="36" y="50" width="888" height="14" fill="#f8fafc"/>
+  <circle cx="58" cy="46" r="5" fill="#ef4444"/>
+  <circle cx="76" cy="46" r="5" fill="#f59e0b"/>
+  <circle cx="94" cy="46" r="5" fill="#22c55e"/>
+  <rect x="260" y="37" width="440" height="18" rx="9" fill="#e2e8f0"/>
+  <text x="480" y="49" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#475569" text-anchor="middle">web-iot-monitoring.vercel.app — Clactify Dashboard</text>
+
+  <!-- Sidebar -->
+  <rect x="36" y="64" width="160" height="448" fill="url(#maroon)"/>
+  <text x="58" y="96" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Clactify</text>
+  <text x="58" y="112" font-family="system-ui, sans-serif" font-size="9" fill="#fecdd3">IoT &amp; AI Monitoring</text>
+  <rect x="48" y="132" width="136" height="30" rx="6" fill="rgba(255,255,255,0.18)"/>
+  <text x="64" y="151" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#ffffff">Dashboard</text>
+  <text x="64" y="185" font-family="system-ui, sans-serif" font-size="11" fill="#fde2e4">Monitoring Results</text>
+  <text x="64" y="215" font-family="system-ui, sans-serif" font-size="11" fill="#fde2e4">Evaluation Reports</text>
+  <text x="64" y="245" font-family="system-ui, sans-serif" font-size="11" fill="#fde2e4">Schedule Input</text>
+  <text x="64" y="275" font-family="system-ui, sans-serif" font-size="11" fill="#fde2e4">Settings</text>
+  <rect x="48" y="458" width="136" height="32" rx="6" fill="rgba(0,0,0,0.2)"/>
+  <text x="116" y="478" font-family="system-ui, sans-serif" font-size="10" fill="#fecdd3" text-anchor="middle">RBAC • UAT Approved</text>
+
+  <!-- Main Content -->
+  <rect x="196" y="64" width="728" height="448" fill="#f8fafc"/>
+  <text x="220" y="96" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">Classroom Activity Overview</text>
+  <text x="220" y="113" font-family="system-ui, sans-serif" font-size="10" fill="#64748b">Supabase Realtime • Speech-to-Text &amp; AI Classification</text>
+
+  <!-- KPI Cards -->
+  <rect x="220" y="130" width="160" height="72" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="234" y="152" font-family="system-ui, sans-serif" font-size="10" fill="#64748b">Total Sesi Kuliah</text>
+  <text x="234" y="182" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#0f172a">49</text>
+
+  <rect x="394" y="130" width="160" height="72" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="408" y="152" font-family="system-ui, sans-serif" font-size="10" fill="#64748b">Dosen Terpantau</text>
+  <text x="408" y="182" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#0f172a">12</text>
+
+  <rect x="568" y="130" width="160" height="72" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="582" y="152" font-family="system-ui, sans-serif" font-size="10" fill="#64748b">Kehadiran Dosen</text>
+  <text x="582" y="182" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#8b2635">87.5%</text>
+
+  <rect x="742" y="130" width="160" height="72" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="756" y="152" font-family="system-ui, sans-serif" font-size="10" fill="#64748b">Aktivitas Dominan</text>
+  <text x="756" y="180" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Ceramah 52.8%</text>
+
+  <!-- Charts Row -->
+  <rect x="220" y="218" width="334" height="142" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="236" y="240" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#0f172a">Distribusi Aktivitas Pembelajaran</text>
+  <circle cx="305" cy="300" r="38" fill="none" stroke="#e2e8f0" stroke-width="14"/>
+  <circle cx="305" cy="300" r="38" fill="none" stroke="#8b2635" stroke-width="14" stroke-dasharray="126 113" transform="rotate(-90 305 300)"/>
+  <circle cx="305" cy="300" r="38" fill="none" stroke="#3b82f6" stroke-width="14" stroke-dasharray="60 179" stroke-dashoffset="-126" transform="rotate(-90 305 300)"/>
+  <text x="372" y="286" font-family="system-ui, sans-serif" font-size="10" fill="#334155">● Ceramah (52.8%)</text>
+  <text x="372" y="305" font-family="system-ui, sans-serif" font-size="10" fill="#334155">● Diskusi &amp; Tanya Jawab</text>
+  <text x="372" y="324" font-family="system-ui, sans-serif" font-size="10" fill="#334155">● Praktik / Lainnya</text>
+
+  <rect x="568" y="218" width="334" height="142" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="584" y="240" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#0f172a">Tren Aktivitas &amp; Validasi AI</text>
+  <polyline points="592,330 645,305 700,315 755,278 810,288 875,260" fill="none" stroke="#8b2635" stroke-width="3" stroke-linecap="round"/>
+  <polyline points="592,338 645,326 700,332 755,310 810,318 875,296" fill="none" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Bottom Validation Strip -->
+  <rect x="220" y="374" width="682" height="118" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="236" y="398" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#0f172a">Traceable AI Validation &amp; PDF Evaluation Export</text>
+  <rect x="236" y="412" width="210" height="62" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="250" y="436" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#0f172a">Session Video Playback</text>
+  <text x="250" y="454" font-family="system-ui, sans-serif" font-size="9.5" fill="#64748b">Cross-check AI labels with video</text>
+  <rect x="458" y="412" width="210" height="62" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="472" y="436" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#0f172a">Raw Data Traceability</text>
+  <text x="472" y="454" font-family="system-ui, sans-serif" font-size="9.5" fill="#64748b">Speech-to-text logs &amp; timestamps</text>
+  <rect x="680" y="412" width="206" height="62" rx="8" fill="#fdf2f2" stroke="#fecdd3"/>
+  <text x="694" y="436" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#8b2635">Export Laporan PDF</text>
+  <text x="694" y="454" font-family="system-ui, sans-serif" font-size="9.5" fill="#9f1239">Ready for Study Program review</text>
+</svg>
