@@ -1,6 +1,6 @@
-# Clactify — IoT/AI Classroom Activity Monitoring Dashboard
+# Clactify — Frontend Dashboard (IoT/AI Classroom Activity Monitoring)
 
-Web dashboard for **Clactify**, an IoT and AI-powered classroom activity monitoring and lecture evaluation system (Capstone Project, Bachelor of Computer Engineering, Telkom University).
+**Frontend web application** for **Clactify**, an IoT and AI-powered classroom activity monitoring and lecture evaluation system (Capstone Project, Bachelor of Computer Engineering, Telkom University). This repository contains the **UI/UX implementation and React + TypeScript frontend**, integrated with a separate FastAPI backend and Supabase.
 
 **Live Demo:** [web-iot-monitoring.vercel.app](https://web-iot-monitoring.vercel.app)
 
@@ -12,35 +12,34 @@ Web dashboard for **Clactify**, an IoT and AI-powered classroom activity monitor
 
 Higher education learning evaluation often relies on subjective self-reporting, manual observation, or end-of-semester questionnaires. **Clactify** provides lecturers and study program administrators with objective, traceable classroom activity analytics generated via speech-to-text and AI classification—paired with session video and raw logs so every AI output can be validated.
 
-## Architecture Flow
+## Frontend Integration Flow
 
 ```mermaid
 flowchart LR
-    A["Classroom IoT / Audio"] --> B["Speech-to-Text & AI Classification (FastAPI)"]
-    B --> C["Supabase Database & Realtime"]
-    C --> D["Clactify React + TypeScript Dashboard"]
-    D --> E["PDF Evaluation Reports & Video Validation"]
+    A["Separate Backend (FastAPI: Speech-to-Text & AI)"] --> B["Supabase Database & Realtime"]
+    B --> C["Clactify Frontend (React + TypeScript)"]
+    C --> D["Dashboard Analytics, Video Validation & PDF Reports"]
 ```
 
-## Key Features
+## Key Frontend Features
 
 - **9 Core Dashboard Pages:** Implemented from custom Figma designs—Dashboard (KPI cards & 3 chart types), Monitoring Results, Monitoring Detail, Evaluation Reports, Schedule Input, RPS Input, and Settings.
-- **AI Validation & Traceability:** Session detail view displaying recorded session video alongside raw speech-to-text data and timestamps so AI classification results can be verified.
+- **AI Validation & Traceability UI:** Session detail view displaying recorded session video alongside raw speech-to-text data and timestamps so AI classification results can be verified.
 - **Realtime Updates:** Powered by **Supabase Realtime** subscriptions to push live monitoring updates without excessive polling.
-- **Security & Role-Based Access Control (RBAC):** Custom route guards (`AdminRoute` / `ProtectedRoute`) governing stakeholder access, login rate limiting, and idle auto-logout (`react-idle-timer`).
+- **Security & Role-Based Access Control (RBAC):** Custom frontend route guards (`AdminRoute` / `ProtectedRoute`) governing stakeholder access, login rate limiting, and idle auto-logout (`react-idle-timer`).
 - **Evaluation Reports:** Structured lecturer and course evaluation summaries exportable to PDF/CSV.
 
 ## Engineering Highlights
 
 - **Replacing Polling with Supabase Realtime:** Switched dashboard data synchronization from periodic HTTP polling to Supabase Realtime channels, reducing redundant network requests while keeping monitoring results responsive.
-- **Designing for AI Trust:** Because automated classroom classification can have edge-case inaccuracies, the UI pairs summary charts with a traceable detail view (video playback + raw transcript logs) so stakeholders can audit predictions before acting on them.
+- **Designing for AI Trust:** Because automated classroom classification can have edge-case inaccuracies, the frontend pairs summary charts with a traceable detail view (video playback + raw transcript logs) so stakeholders can audit predictions before acting on them.
 - **Session & Access Hardening:** Implemented role-based route protection (`AdminRoute`/`ProtectedRoute`), client-side idle timeout auto-logout, and login rate limiting for multi-role academic environments.
 
 ## Tech Stack
 
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS, React Router
 - **Data & Visualization:** Recharts, PapaParse, React Calendar, Framer Motion, Lucide React
-- **Backend & Auth Integration:** Supabase (`@supabase/supabase-js`), Axios, FastAPI backend
+- **Backend & Auth Integration:** Supabase (`@supabase/supabase-js`), Axios, FastAPI API integration
 
 ## Environment Variables
 
@@ -74,7 +73,7 @@ npm run preview
 
 ## Author
 
-**Fadhil Ahmad Izzati**  
+**Fadhil Ahmad Izzati** *(UI/UX & Frontend Developer)*  
 - LinkedIn: [linkedin.com/in/fadhilahmad](https://www.linkedin.com/in/fadhilahmad)  
 - Email: `fadhilizzati11@gmail.com`  
 - GitHub: [github.com/Ragen11](https://github.com/Ragen11)
